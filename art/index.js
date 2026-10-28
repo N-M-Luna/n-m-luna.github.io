@@ -1,5 +1,6 @@
 //Archive
 const scansCatalogue = [
+    //TODO Green mile collection
     {title: '28 y F',
         partOfSeries: '',
         year: 2025,
@@ -270,6 +271,7 @@ const scansCatalogue = [
         tags: ['cat', 'greeting card', 'hand-lettering'],
         fileName: 'catCardNo5'
     },
+    //TODO Chamolay Faerie
     {title: 'Chaotic Neutral',
         partOfSeries: '',
         year: 2018,
@@ -980,6 +982,7 @@ const scansCatalogue = [
         tags: ['creative exercise', 'blob painting', 'cat'],
         fileName: '2024miau'
     },
+    //TODO The Mind Flaying Emperor
     {title: 'Neko',
         partOfSeries: '',
         year: 2025,
@@ -1160,6 +1163,7 @@ const scansCatalogue = [
         tags: ['local scene'],
         fileName: '2021puntaReyes'
     },
+    //TODO Reading Chair
     {title: 'Rhonda the Human and Nadja the Dragon 15',
         partOfSeries: 'Rhonda and Nadja',
         year: 2015,
@@ -1290,6 +1294,8 @@ const scansCatalogue = [
         tags: ['pin up', 'traditional American tattoo'],
         fileName: '2025sharkPinup'
     },
+    //TODO Sleeping cactus
+    //TODO Smoking Robot
     {title: 'Space Babe (Blue)',
         partOfSeries: 'OG Space Babes',
         year: 2022,
@@ -2330,4 +2336,77 @@ function activate(sectionID, fromFooter = false) {
 function takeMeToTheTop() {
   document.body.scrollTop = 0;
   document.documentElement.scrollTop = 0;
+}
+
+//Art Market Inventory
+const inventoryCatalogue = {
+    'space-babes': [
+        '2026spaceBabeInPink',
+        '2026spaceBabeInBlue',
+        '2023greenHairSpaceBabe',
+        '2025hotToasterNo1',
+        '2025hotToasterNo2',
+        '2024zSpacegirl',
+        '2022spaceBabeExplorer',
+        '2021sallySupernova',
+        '2022spaceBabe(White)',
+        '2022spaceBabe(Purple)',
+        '2022spaceBabe(Green)',
+        '2022spaceBabe(Blue)',
+    ],
+    'pop-culture': [ //Killboy 1 and 2
+        '2026myPet',
+        '2024theAdventuresOfZeldaNo1',
+        '2024theAdventuresOfZeldaNo2',
+        '2024theAdventuresOfZeldaNo3',
+        '2023royalty',
+        '2024cortanaFlashNo1',
+        '2024cortanaFlashNo2',
+        '2023starTease',
+        '2023beetleguiseFlash',
+        '2021velma',
+        '2021daphne',
+        '2024dazedAndConfused',
+    ],
+    'robots': [
+        '2023zenAndTheArtOfRobotMaintenance',
+        '2023theRobotTrainStationScene',
+        '2023inkbot'
+    ],
+    'cats': [
+        '2023coolCatsSaySorryMom',
+        '2021unamusedKitties',
+        '2020yinYangCats'
+    ],
+    'fantasy': [
+        '2024theElfWithTheDragonTattoo',
+        '2024theFates',
+        '2024merfolk',
+        '2023theForestScene',
+        '2023theDancingOnionheadsScene',
+        '2023rolinsVampire',
+    ],
+    'tattoo-designs': [ //Ingredientes
+        '2025sharkPinup',
+        '2025fishLegsNo1',
+        '2025fishLegsNo2',
+        '2024ruin',
+        '2023tattooedPinupNo1',
+        '2023tattooedPinupNo2',
+        '2023tattooedPinupNo3',
+        '2023tattooedPinupNo4',
+        '2022mermaidRider',
+        '2022gypsyFlash',
+        '2022poisonFlash',
+    ],
+}
+const unformattedSectionNames = document.getElementsByTagName('h2');
+const inventorySections = document.getElementsByClassName('inventory-section');
+for(let i = 0; i < inventorySections.length; i++) {
+    const sectionName = unformattedSectionNames[i].innerHTML;
+    const nameInCatalogue = sectionName.replaceAll(' ', '-').toLowerCase();
+    const inventoryList = inventoryCatalogue[nameInCatalogue];
+    inventoryList.forEach(iItem => {
+        inventorySections[i].innerHTML += '<div class="inventory-item"><img src="scans/' + iItem + '.jpeg" alt="' + iItem + '"></div>' ;
+    });
 }
