@@ -2343,61 +2343,77 @@ const inventoryCatalogue = {
     'space-babes': [
         '2026spaceBabeInPink',
         '2026spaceBabeInBlue',
-        '2023greenHairSpaceBabe',
         '2025hotToasterNo1',
         '2025hotToasterNo2',
-        '2024zSpacegirl',
-        '2022spaceBabeExplorer',
+        '2023greenHairSpaceBabe',
         '2021sallySupernova',
+        '2022spaceBabeExplorer',
+        '',
+        '2022spaceBabe(Green)',
         '2022spaceBabe(White)',
         '2022spaceBabe(Purple)',
-        '2022spaceBabe(Green)',
         '2022spaceBabe(Blue)',
+        // 18+
+        '2024zSpacegirl',
     ],
-    'pop-culture': [ //Killboy 1 and 2
+    'pop-culture': [
+        '2024cortanaFlashNo1',
+        '2024cortanaFlashNo2',
+        '2026froggyFighters',
+        '2023beetleguiseFlash',
+        '2023royalty',
+        '2021velma',
+        '2021daphne',
         '2026myPet',
         '2024theAdventuresOfZeldaNo1',
         '2024theAdventuresOfZeldaNo2',
         '2024theAdventuresOfZeldaNo3',
-        '2023royalty',
-        '2024cortanaFlashNo1',
-        '2024cortanaFlashNo2',
+        '',
+        //18+
         '2023starTease',
-        '2023beetleguiseFlash',
-        '2021velma',
-        '2021daphne',
         '2024dazedAndConfused',
-    ],
-    'robots': [
-        '2023zenAndTheArtOfRobotMaintenance',
-        '2023theRobotTrainStationScene',
-        '2023inkbot'
-    ],
-    'cats': [
-        '2023coolCatsSaySorryMom',
-        '2021unamusedKitties',
-        '2020yinYangCats'
+        '2025killboyPowerheadNo1',
+        '2025killboyPowerheadNo2',
     ],
     'fantasy': [
         '2024theElfWithTheDragonTattoo',
         '2024theFates',
         '2024merfolk',
         '2023theForestScene',
+        '2026chamolayFaerie',
+        '2025birthdayFaerie',
         '2023theDancingOnionheadsScene',
+        '2026sleepingCactus',
+        '2026theMindFlayingEmperor',
+        '2023coolCatsSaySorryMom',
+        '2021unamusedKitties',
+        '2020yinYangCats',
+        //
+        '2026smokingRobot',
+        '2023zenAndTheArtOfRobotMaintenance',
+        '2023theRobotTrainStationScene',
+        '2023inkbot',
+        //18+
         '2023rolinsVampire',
     ],
     'tattoo-designs': [ //Ingredientes
         '2025sharkPinup',
         '2025fishLegsNo1',
         '2025fishLegsNo2',
-        '2024ruin',
+        '2024ruin',//
+        '2022gypsyFlash',
+        '2022poisonFlash',
+        '2021coffeeFiendFlash',
+        '2025flashOnBookPages',//
         '2023tattooedPinupNo1',
         '2023tattooedPinupNo2',
         '2023tattooedPinupNo3',
         '2023tattooedPinupNo4',
         '2022mermaidRider',
-        '2022gypsyFlash',
-        '2022poisonFlash',
+        '2026hunter',
+        '2026prey'
+    ],
+    'post-cards': [
     ],
 }
 const unformattedSectionNames = document.getElementsByTagName('h2');

@@ -573,9 +573,9 @@ footer p {
   padding: 0 4px;
 }
 .inventory-item {
-  -ms-flex: 25%; /* IE10 */
-  flex: 25%;
-  max-width: 25%;
+  -ms-flex: 20%; /* IE10 */
+  flex: 20%;
+  max-width: 20%;
   padding: 0 4px;
 }
 .inventory-item img {
